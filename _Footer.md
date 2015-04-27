@@ -1,1 +1,1 @@
-`Appic - Unire "Combine to enlighten"`
+Appic - Unire "Combine to enlighten"
